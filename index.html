@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>竞赛管理系统</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="./css/base.css">
+
+  <link rel="stylesheet" href="./css/common.css">
+
+  <link rel="stylesheet" href="./css/index.css">
+
+</head>
+
+<body>
+  <!-- d-flex -->
+  <div class="d-flex">
+    <!-- 侧边栏 -->
+    <div class="sidebar">
+      <!-- sidebar-header -->
+      <div class="sidebar-header">
+        <h4><i class="bi bi-trophy"></i> 竞赛管理系统</h4>
+        <p class="mb-0 small">学生工作台</p>
+      </div>
+      <!-- sidebar-menu-->
+      <div class="sidebar-menu">
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a href="#dashboard" class="nav-link active">
+              <i class="bi bi-speedometer2"></i> 竞赛查看
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#competitions" class="nav-link active">
+              <i class="bi bi-trophy"></i> 留言讨论
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#notifications" class="nav-link active">
+              <i class="bi bi-megaphone"></i> 团队管理
+              <span class="badge rounded-pill bg-danger notification-badge">3</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#teams" class="nav-link active">
+              <i class="bi bi-people"></i> 获奖查看
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#awards" class="nav-link active">
+              <i class="bi bi-award"></i> 资料浏览
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#resources" class="nav-link active">
+              <i class="bi bi-folder"></i> 发票上传
+            </a>
+          </li>
+          <li class="nav-item mt-4">
+            <a href="#settings" class="nav-link active">
+              <i class="bi bi-gear"></i> 系统设置
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 主内容区 -->
+    <div class="main-content">
+      <!-- 顶部导航 -->
+      <div class="header d-flex justify-content-between align-items-center">
+        <h4 class="mb-0">竞赛面板</h4>
+        <div class="d-flex align-items-center">
+          <!-- 搜索 -->
+          <div class="input-group me-3" style="width: 300px;">
+            <input type="text" class="form-control" placeholder="搜索...">
+            <button class="btn btn-outline-secondary" type="button">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+          <!-- 用户 -->
+          <div class="dropdown">
+            <button class="btn btn-light dropdown-toggle" type="button" id="userDropdown" data-bs-toggle="dropdown">
+              <i class="bi bi-person-circle me-1"></i> 同学
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#"><i class="bi bi-person me-2"></i>个人资料</a></li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-lock me-2"></i>修改密码</a>
+              </li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-left me-2"></i>退出登录</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 小板块 -->
+
+      <div class="row">
+        <div class="col-md-3">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="text-muted mb-2">进行中竞赛</h6>
+                  <h3 class="mb-0">3</h3>
+                </div>
+                <div class="bg-primary bg-opacity-10 p-3 rounded">
+                  <i class="bi bi-trophy text-primary" style="font-size: 1.5rem;"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="text-muted mb-2">我的团队</h6>
+                  <h3 class="mb-0">3</h3>
+                </div>
+                <div class="bg-primary bg-opacity-10 p-3 rounded">
+                  <i class="bi bi-person-check text-primary" style="font-size: 1.5rem;"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="text-muted mb-2">未读通知</h6>
+                  <h3 class="mb-0">3</h3>
+                </div>
+                <div class="bg-primary bg-opacity-10 p-3 rounded">
+                  <i class="bi bi-bell text-primary" style="font-size: 1.5rem;"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="text-muted mb-2">发票审核</h6>
+                  <h3 class="mb-0">3</h3>
+                </div>
+                <div class="bg-primary bg-opacity-10 p-3 rounded">
+                  <i class="bi bi-file-earmark-check text-primary" style="font-size: 1.5rem;"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 比赛详情 -->
+        <div class="competition-details">
+          <!-- 比赛详情 header 区域 -->
+          <div class="competition-header">
+            <h4>比赛详情</h4>
+            <div class="sort-options">
+              <p>
+                <a href="#">
+                  <i class="bi bi-sort-down text-primary" style="font-size: 1rem;"></i> 排序
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <!-- 比赛详情内容区域 -->
+          <div class="competition-list">
+            <ul>
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+              <!-- 新增卡片 -->
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+              <li class="competition-item">
+                <div class="competition-image">
+                  <img src="#" alt="竞赛图片">
+                  <p></p>
+                </div>
+                <div class="competition-info">
+                  <p>比赛状态</p>
+                  <a href="#">查看详情</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+
+      </div>
+
+</body>
+
+</html>

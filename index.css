@@ -1,0 +1,257 @@
+/* 首页内容的样式 */
+
+/* 颜色 */
+:root {
+  --primary-blue: #1a73e8;
+  --light-blue: #e8f0fe;
+  --dark-blue: #0d47a1;
+  --white: #ffffff;
+}
+
+/* 确保 body 和 html 占满页面高度 */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+  background-color: var(--white);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  height: 100%;
+  position: fixed;
+  width: 250px;
+}
+
+.sidebar-header {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  padding: 20px;
+  text-align: center;
+}
+
+.sidebar-menu {
+  padding: 20px 0;
+  /* 增加顶部和底部的内边距 */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* 将内容推到顶部和底部 */
+  height: 100%;
+  /* 确保整个侧边栏占满全高 */
+}
+
+.sidebar-menu .nav-item {
+  margin-bottom: 20px;
+  /* 增加菜单项之间的间距，您可以根据需要调整该值 */
+}
+
+.sidebar-menu .nav-link {
+  color: #333;
+  border-radius: 5px;
+  margin: 5px 15px;
+  padding: 10px 15px;
+  transition: all 0.3s;
+}
+
+.sidebar-menu .nav-link:hover {
+  background-color: var(--light-blue);
+  color: var(--primary-blue);
+}
+
+.sidebar-menu .nav-link .active {
+  background-color: var(--primary-blue);
+  color: var(--white);
+}
+
+.sidebar-menu .nav-link i {
+  margin-right: 10px;
+}
+
+/* 系统设置固定在最底部 */
+.sidebar-menu .mt-4 .bi-gear {
+  margin-top: auto;
+  /* 将系统设置菜单项推到最底部 */
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+  width: 100%;
+}
+
+.header {
+  background-color: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+  padding: 15px 20px;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  background-color: var(--primary-blue);
+  border-radius: 10px 10px 0 0 !important;
+  color: var(--white);
+  font-weight: 600;
+}
+
+
+/* 比赛详情 */
+.competition-details {
+  width: 100%;
+}
+
+/* header部分背景 */
+.competition-details .competition-header {
+  display: flex;
+  background-color: var(--primary-blue);
+  /* 主蓝色背景 */
+  color: var(--white);
+  /* 白色文字 */
+  padding: 15px;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.competition-details .competition-header h4 {
+  margin-left: 10px;
+  flex-grow: 1;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.competition-details .competition-header .sort-options {
+  background-color: var(--light-blue);
+  /* 浅蓝色背景 */
+  border-radius: 5px;
+}
+
+.sort-options a {
+  display: flex;
+  align-items: center;
+  /* 让图标和文本垂直居中 */
+  font-size: 14px;
+  /* 调整文字大小 */
+  padding: 3px 10px;
+  /* 减小上下内边距来调整按钮的高度 */
+}
+
+.sort-options i {
+  margin-right: 5px;
+  /* 给图标和文字之间增加间距 */
+}
+
+.competition-details .competition-header .sort-options a {
+  font-size: 14px;
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+
+.competition-details .competition-header .sort-options a:hover {
+  text-decoration: underline;
+}
+
+/* 比赛详情内容 */
+.competition-details .competition-list ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* 四列布局 */
+  gap: 20px;
+  /* 卡片之间的间距 */
+  margin-top: 20px;
+  padding: 0;
+  width: 100%;
+  /* 保证比赛详情部分宽度一致 */
+}
+
+.competition-details .competition-list ul .competition-item {
+  background-color: var(--primary-blue);
+  /* 与 header 一致的主蓝色背景 */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  /* 微妙的阴影效果 */
+  transition: transform 0.3s, box-shadow 0.3s;
+  /* 增加悬停时的交互效果 */
+  width: 100%;
+  /* 保证卡片宽度填充满父容器 */
+}
+
+.competition-details .competition-list ul .competition-item:hover {
+  transform: translateY(-5px);
+  /* 卡片悬停时的效果 */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  /* 提升阴影效果 */
+}
+
+.competition-details .competition-list ul .competition-item .competition-image {
+  height: 170px;
+  background-color: var(--dark-blue);
+  /* 深蓝色背景，与 header 一致 */
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  background-position: center;
+  background-size: cover;
+}
+
+.competition-details .competition-list ul .competition-item .competition-info {
+  padding: 10px;
+  text-align: center;
+  background-color: var(--white);
+  /* 白色背景 */
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.competition-details .competition-list ul .competition-item .competition-info p {
+  color: var(--dark-blue);
+  /* 深蓝色文字 */
+}
+
+.competition-details .competition-list ul .competition-item .competition-info a {
+  color: var(--primary-blue);
+  /* 蓝色文字 */
+  text-decoration: none;
+}
+
+.competition-details .competition-list ul .competition-item .competition-info a:hover {
+  text-decoration: underline;
+}
+
+/* 响应式布局调整 */
+@media (max-width: 1200px) {
+  .competition-details .competition-list ul {
+    grid-template-columns: repeat(3, 1fr);
+    /* 三列布局 */
+  }
+}
+
+@media (max-width: 768px) {
+  .competition-details .competition-list ul {
+    grid-template-columns: repeat(2, 1fr);
+    /* 两列布局 */
+  }
+}
+
+@media (max-width: 480px) {
+  .competition-details .competition-list ul {
+    grid-template-columns: 1fr;
+    /* 单列布局 */
+  }
+}
