@@ -1,0 +1,770 @@
+/* 首页内容的样式 */
+
+/* 颜色 */
+:root {
+  --primary-blue: #1a73e8;
+  --light-blue: #e8f0fe;
+  --dark-blue: #0d47a1;
+  --white: #ffffff;
+}
+
+/* 确保 body 和 html 占满页面高度 */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 固定左侧导航栏 */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  /* 高度占满整个视口 */
+  background-color: #fff;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  /* 增加侧边栏阴影 */
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* 将内容均匀分布并将系统设置推到底部 */
+}
+
+.sidebar-header {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  padding: 20px;
+  text-align: center;
+}
+
+
+.sidebar-menu {
+  flex-grow: 1;
+  /* 让菜单部分占据空间 */
+}
+
+.system-setting {
+  margin-top: auto;
+  /* 将系统设置项推到最底部 */
+}
+
+
+/* 使系统设置项和其他菜单项保持一致的样式 */
+.sidebar-menu .nav-link {
+  color: #333;
+  font-size: 16px;
+  padding: 12px 20px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-menu .nav-link:hover {
+  background-color: #f1f1f1;
+  border-radius: 6px;
+}
+
+/* 系统设置图标与文本的间距 */
+.sidebar-menu .nav-link i {
+  margin-right: 10px;
+}
+
+
+.sidebar-menu .nav-item {
+  margin-bottom: 10px;
+}
+
+.sidebar-menu .nav-link {
+  color: #333;
+  border-radius: 5px;
+  margin: 5px 15px;
+  padding: 10px 15px;
+  transition: all 0.3s;
+}
+
+.sidebar-menu .nav-link:hover {
+  background-color: var(--light-blue);
+  color: var(--primary-blue);
+}
+
+.sidebar-menu .nav-link .active {
+  background-color: var(--primary-blue);
+  color: var(--white);
+}
+
+.sidebar-menu .nav-link i {
+  margin-right: 10px;
+}
+
+/* 系统设置固定在最底部 */
+.sidebar-menu .mt-4 .bi-gear {
+  margin-top: auto;
+  /* 将系统设置菜单项推到最底部 */
+}
+
+/* 竞赛查看页面 */
+.competition-details {
+  width: 100%;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+.competition-header {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--primary-blue);
+  color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.competition-header h4 {
+  margin: 0;
+}
+
+.sort-options a {
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.sort-options a:hover {
+  text-decoration: underline;
+}
+
+/* 竞赛列表容器 */
+.competition-list {
+  margin-top: 20px;
+  overflow-x: auto;
+  /* 允许水平滚动 */
+  white-space: nowrap;
+  /* 确保子元素水平排列 */
+  padding-bottom: 20px;
+}
+
+.competitions-container {
+  display: inline-flex;
+  /* 使用 flex 来使卡片横向排列 */
+  gap: 20px;
+  /* 卡片之间的间距 */
+}
+
+.competition-item {
+  display: inline-block;
+  /* 每个卡片单独显示 */
+  background-color: #fff;
+  padding: 20px;
+  /* 增加内边距来使卡片宽一些 */
+  border-radius: 10px;
+  width: 300px;
+  /* 设置每个卡片的宽度，使其更宽 */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  text-align: center;
+  /* 使内容居中 */
+}
+
+.competition-item:hover {
+  transform: translateY(-5px);
+  /* 卡片悬停时的效果 */
+}
+
+.competition-item .competition-image {
+  width: 100%;
+  height: 200px;
+  /* 增加图片的高度 */
+  background-color: #e9ecef;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+  padding: 10px;
+}
+
+.competition-item .competition-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.competition-item .competition-info {
+  padding: 10px;
+}
+
+.competition-item .competition-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  /* 调整字体大小以适应卡片 */
+}
+
+.competition-item .competition-info a {
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+
+.competition-item .competition-info a:hover {
+  text-decoration: underline;
+}
+
+/* 留言讨论页面 */
+.discussion {
+  width: 100%;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+/* 标题样式 */
+.discussion-header {
+  background-color: var(--primary-blue);
+  color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.discussion-header h4 {
+  margin: 0;
+}
+
+/* 留言列表 */
+.discussion-list {
+  margin-top: 20px;
+}
+
+.discussion-item {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+}
+
+.discussion-header-info p {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.text-muted {
+  font-size: 0.9rem;
+}
+
+.discussion-body {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.discussion-footer {
+  margin-top: 10px;
+  text-align: right;
+}
+
+.discussion-footer a {
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+
+.discussion-footer a:hover {
+  text-decoration: underline;
+}
+
+/* 留言输入区 */
+.discussion-input {
+  margin-top: 20px;
+}
+
+textarea.form-control {
+  resize: none;
+}
+
+button.btn {
+  width: 100%;
+  font-size: 16px;
+  padding: 10px;
+}
+
+/* 基础页面样式 */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  /* 淡灰背景 */
+  color: #333;
+}
+
+/* 基础页面样式 */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  /* 淡灰背景 */
+  color: #333;
+}
+
+/* 获奖查看页面 */
+.award-view {
+  width: 100%;
+  padding: 40px 20px;
+  /* 增加上下内边距 */
+  background-color: #fff;
+  /* 背景白色 */
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  /* 增加阴影效果 */
+  margin-bottom: 40px;
+  /* 增加底部的间距 */
+}
+
+.award-header {
+  background-color: var(--primary-blue);
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* 顶部阴影 */
+}
+
+.award-header h4 {
+  margin: 0;
+  font-size: 28px;
+  /* 调整标题字体 */
+}
+
+/* 奖项列表 */
+.award-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+/* 奖项卡片 */
+.award-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 320px;
+  /* 设置最大宽度 */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* 卡片阴影 */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  /* 过渡效果 */
+  overflow: hidden;
+  /* 隐藏溢出内容 */
+  background: linear-gradient(135deg, #e2e9f1, #ffffff);
+  /* 渐变背景 */
+  margin-bottom: 20px;
+  /* 增加卡片与下方内容的间距 */
+}
+
+.award-item:hover {
+  transform: translateY(-5px);
+  /* 悬浮效果 */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  /* 更强的阴影 */
+}
+
+.award-image {
+  width: 100%;
+  height: 180px;
+  /* 增加图片的高度 */
+  background-color: #e9ecef;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.award-image img {
+  width: 80%;
+  /* 确保图片适应卡片 */
+  max-height: 100%;
+  border-radius: 8px;
+}
+
+.award-info {
+  text-align: left;
+}
+
+.award-info p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.award-info p strong {
+  font-weight: bold;
+}
+
+.award-info a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 20px;
+  background-color: var(--primary-blue);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+}
+
+.award-info a:hover {
+  background-color: #0056b3;
+  /* 悬停时颜色变化 */
+}
+
+/* 使页面响应式，适应不同屏幕 */
+@media (max-width: 768px) {
+  .award-list {
+    justify-content: center;
+  }
+
+  .award-item {
+    max-width: 100%;
+    /* 小屏幕上占满宽度 */
+  }
+}
+
+@media (max-width: 480px) {
+  .award-header h4 {
+    font-size: 24px;
+  }
+
+  .award-item {
+    padding: 15px;
+  }
+}
+
+/* 主内容区 */
+.main-content {
+  margin-left: 270px;
+  /* 留出左侧导航栏的空间 */
+  padding: 20px;
+  height: 100vh;
+  /* 让页面占满整个视口高度 */
+  display: flex;
+  flex-wrap: wrap;
+  /* 让不同模块并排显示 */
+  gap: 20px;
+  /* 增加模块之间的间距 */
+  overflow: visible;
+  /* 允许内容区域不显示滚动条 */
+}
+
+/* 资料浏览页面 */
+.resources {
+  width: 100%;
+  padding: 20px 20px;
+  /* 修改内边距，确保与其他模块一致 */
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.resources-header {
+  background-color: var(--primary-blue);
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.resources-header h4 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.resources-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+/* 资料卡片 */
+.resource-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  width: calc(33.33% - 20px);
+  /* 每行显示三个卡片 */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e2e9f1, #ffffff);
+  margin-bottom: 20px;
+}
+
+.resource-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.resource-info {
+  text-align: left;
+}
+
+.resource-info h5 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.resource-info p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.resource-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.resource-actions a {
+  display: inline-block;
+  padding: 8px 20px;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+}
+
+.resource-actions a:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+
+/* 系统设置页面 */
+.settings {
+  width: 100%;
+  padding: 20px 20px;
+  /* 调整内边距，与其他模块一致 */
+  background-color: #f4f7f6;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.settings-header {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.settings-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+
+.settings-card:hover {
+  transform: translateY(-4px);
+}
+
+.settings-card h5 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: var(--primary-blue);
+}
+
+.settings-card .form-control {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.settings-card .btn,
+.theme-btn {
+  background-color: var(--primary-blue);
+  color: #fff;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.settings-card .btn:hover,
+.theme-btn:hover {
+  background-color: #0056b3;
+}
+
+.theme-options {
+  display: flex;
+  gap: 10px;
+}
+
+.theme-btn.light {
+  background-color: #f1f1f1;
+  color: #333;
+}
+
+.theme-btn.dark {
+  background-color: #333;
+  color: #fff;
+}
+
+
+/* 比赛详情 */
+.competition-details {
+  width: 100%;
+}
+
+/* header部分背景 */
+.competition-details .competition-header {
+  display: flex;
+  background-color: var(--primary-blue);
+  /* 主蓝色背景 */
+  color: var(--white);
+  /* 白色文字 */
+  padding: 15px;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.competition-details .competition-header h4 {
+  margin-left: 10px;
+  flex-grow: 1;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.competition-details .competition-header .sort-options {
+  background-color: var(--light-blue);
+  /* 浅蓝色背景 */
+  border-radius: 5px;
+}
+
+.sort-options a {
+  display: flex;
+  align-items: center;
+  /* 让图标和文本垂直居中 */
+  font-size: 14px;
+  /* 调整文字大小 */
+  padding: 3px 10px;
+  /* 减小上下内边距来调整按钮的高度 */
+}
+
+.sort-options i {
+  margin-right: 5px;
+  /* 给图标和文字之间增加间距 */
+}
+
+.competition-details .competition-header .sort-options a {
+  font-size: 14px;
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+
+.competition-details .competition-header .sort-options a:hover {
+  text-decoration: underline;
+}
+
+
+/* 比赛详情内容 */
+.competition-details .competition-list ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* 四列布局 */
+  gap: 20px;
+  /* 卡片之间的间距 */
+  margin-top: 20px;
+  padding: 0;
+  width: 100%;
+  /* 保证比赛详情部分宽度一致 */
+}
+
+.competition-details .competition-list ul .competition-item {
+  background-color: var(--primary-blue);
+  /* 与 header 一致的主蓝色背景 */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  /* 微妙的阴影效果 */
+  transition: transform 0.3s, box-shadow 0.3s;
+  /* 增加悬停时的交互效果 */
+  width: 100%;
+  /* 保证卡片宽度填充满父容器 */
+}
+
+.competition-details .competition-list ul .competition-item:hover {
+  transform: translateY(-5px);
+  /* 卡片悬停时的效果 */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  /* 提升阴影效果 */
+}
+
+.competition-details .competition-list ul .competition-item .competition-image {
+  height: 170px;
+  background-color: var(--dark-blue);
+  /* 深蓝色背景，与 header 一致 */
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  background-position: center;
+  background-size: cover;
+}
+
+.competition-details .competition-list ul .competition-item .competition-info {
+  padding: 10px;
+  text-align: center;
+  background-color: var(--white);
+  /* 白色背景 */
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.competition-details .competition-list ul .competition-item .competition-info p {
+  color: var(--dark-blue);
+  /* 深蓝色文字 */
+}
+
+.competition-details .competition-list ul .competition-item .competition-info a {
+  color: var(--primary-blue);
+  /* 蓝色文字 */
+  text-decoration: none;
+}
+
+.competition-details .competition-list ul .competition-item .competition-info a:hover {
+  text-decoration: underline;
+}
+
+/* 响应式布局调整 */
+@media (max-width: 1200px) {
+  .competition-details .competition-list ul {
+    grid-template-columns: repeat(3, 1fr);
+    /* 三列布局 */
+  }
+}
+
+@media (max-width: 768px) {
+  .competition-details .competition-list ul {
+    grid-template-columns: repeat(2, 1fr);
+    /* 两列布局 */
+  }
+}
+
+@media (max-width: 480px) {
+  .competition-details .competition-list ul {
+    grid-template-columns: 1fr;
+    /* 单列布局 */
+  }
+}

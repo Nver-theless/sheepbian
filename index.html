@@ -21,50 +21,42 @@
 </head>
 
 <body>
-  <!-- d-flex -->
+  <!-- 竞赛管理系统页面 -->
   <div class="d-flex">
-    <!-- 侧边栏 -->
+    <!-- 左侧固定导航栏 -->
     <div class="sidebar">
-      <!-- sidebar-header -->
       <div class="sidebar-header">
         <h4><i class="bi bi-trophy"></i> 竞赛管理系统</h4>
         <p class="mb-0 small">学生工作台</p>
       </div>
-      <!-- sidebar-menu-->
       <div class="sidebar-menu">
         <ul class="nav flex-column">
           <li class="nav-item">
-            <a href="#dashboard" class="nav-link active">
+            <a href="#competitions" class="nav-link active">
               <i class="bi bi-speedometer2"></i> 竞赛查看
             </a>
           </li>
           <li class="nav-item">
-            <a href="#competitions" class="nav-link active">
+            <a href="#discussion" class="nav-link active">
               <i class="bi bi-trophy"></i> 留言讨论
             </a>
           </li>
           <li class="nav-item">
-            <a href="#notifications" class="nav-link active">
-              <i class="bi bi-megaphone"></i> 团队管理
-              <span class="badge rounded-pill bg-danger notification-badge">3</span>
-            </a>
-          </li>
-          <li class="nav-item">
             <a href="#teams" class="nav-link active">
-              <i class="bi bi-people"></i> 获奖查看
+              <i class="bi bi-megaphone"></i> 团队管理
             </a>
           </li>
           <li class="nav-item">
             <a href="#awards" class="nav-link active">
-              <i class="bi bi-award"></i> 资料浏览
+              <i class="bi bi-people"></i> 获奖查看
             </a>
           </li>
           <li class="nav-item">
             <a href="#resources" class="nav-link active">
-              <i class="bi bi-folder"></i> 发票上传
+              <i class="bi bi-folder"></i> 资料浏览
             </a>
           </li>
-          <li class="nav-item mt-4">
+          <li class="nav-item">
             <a href="#settings" class="nav-link active">
               <i class="bi bi-gear"></i> 系统设置
             </a>
@@ -104,9 +96,129 @@
         </div>
       </div>
 
+      <!-- 竞赛查看页面 -->
+      <div class="competition-details" id="competitions">
+        <div class="competition-header">
+          <h4>竞赛查看</h4>
+          <div class="sort-options">
+            <p>
+              <a href="#">
+                <i class="bi bi-sort-down text-primary" style="font-size: 1rem;"></i> 排序
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- 竞赛列表（水平滚动区域）-->
+        <div class="competition-list">
+          <div class="competitions-container">
+            <!-- 竞赛卡片 1 -->
+            <div class="competition-item">
+              <div class="competition-image">
+                <img src="https://via.placeholder.com/200" alt="竞赛图片">
+                <p>2023年编程大赛</p>
+              </div>
+              <div class="competition-info">
+                <p><strong>状态：</strong>进行中</p>
+                <p><strong>时间：</strong>2023年9月1日 - 2023年9月10日</p>
+                <p><strong>参与团队：</strong>15</p>
+                <a href="#">查看详情</a>
+              </div>
+            </div>
+
+            <!-- 竞赛卡片 2 -->
+            <div class="competition-item">
+              <div class="competition-image">
+                <img src="https://via.placeholder.com/200" alt="竞赛图片">
+                <p>数学竞赛</p>
+              </div>
+              <div class="competition-info">
+                <p><strong>状态：</strong>已结束</p>
+                <p><strong>时间：</strong>2023年6月1日 - 2023年6月30日</p>
+                <p><strong>参与团队：</strong>10</p>
+                <a href="#">查看详情</a>
+              </div>
+            </div>
+
+            <!-- 竞赛卡片 3 -->
+            <div class="competition-item">
+              <div class="competition-image">
+                <img src="https://via.placeholder.com/200" alt="竞赛图片">
+                <p>科技创新挑战赛</p>
+              </div>
+              <div class="competition-info">
+                <p><strong>状态：</strong>报名中</p>
+                <p><strong>时间：</strong>2023年12月1日 - 2023年12月20日</p>
+                <p><strong>参与团队：</strong>8</p>
+                <a href="#">查看详情</a>
+              </div>
+            </div>
+
+            <!-- 更多竞赛项 -->
+            <div class="competition-item">
+              <div class="competition-image">
+                <img src="https://via.placeholder.com/200" alt="竞赛图片">
+                <p>创意设计大赛</p>
+              </div>
+              <div class="competition-info">
+                <p><strong>状态：</strong>进行中</p>
+                <p><strong>时间：</strong>2023年11月1日 - 2023年11月15日</p>
+                <p><strong>参与团队：</strong>20</p>
+                <a href="#">查看详情</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 留言讨论页面 -->
+      <div class="discussion" id="discussion">
+        <div class="discussion-header">
+          <h4>留言讨论</h4>
+        </div>
+
+        <!-- 留言列表 -->
+        <div class="discussion-list">
+          <!-- 留言卡片 1 -->
+          <div class="discussion-item">
+            <div class="discussion-header-info">
+              <p><strong>张三</strong> <span class="text-muted">发表于 2023年9月1日</span></p>
+            </div>
+            <div class="discussion-body">
+              <p>这是关于2023年编程大赛的一些讨论。我觉得比赛的规则可以再优化一下。</p>
+            </div>
+            <div class="discussion-footer">
+              <a href="#">回复</a>
+            </div>
+          </div>
+
+          <!-- 留言卡片 2 -->
+          <div class="discussion-item">
+            <div class="discussion-header-info">
+              <p><strong>李四</strong> <span class="text-muted">发表于 2023年8月30日</span></p>
+            </div>
+            <div class="discussion-body">
+              <p>我同意张三的观点，规则如果更清晰一点，参赛者会更有信心。</p>
+            </div>
+            <div class="discussion-footer">
+              <a href="#">回复</a>
+            </div>
+          </div>
+
+          <!-- 更多留言卡片 -->
+        </div>
+
+        <!-- 留言输入区 -->
+        <div class="discussion-input">
+          <textarea class="form-control" placeholder="请输入您的留言..." rows="3"></textarea>
+          <button class="btn btn-primary mt-2">提交留言</button>
+        </div>
+      </div>
+
       <!-- 小板块 -->
 
-      <div class="row">
+      <div class=" row">
         <div class="col-md-3">
           <div class="card">
             <div class="card-body">
@@ -270,9 +382,185 @@
             </ul>
           </div>
         </div>
-
-
       </div>
+
+      <!-- 获奖查看页面 -->
+      <div class="award-view" id="awards">
+        <div class="award-header">
+          <h4>获奖查看</h4>
+        </div>
+
+        <!-- 获奖列表 -->
+        <div class="award-list">
+          <!-- 奖项卡片 1 -->
+          <div class="award-item">
+            <div class="award-image">
+              <img src="https://via.placeholder.com/200" alt="奖项图片">
+              <p>编程大赛一等奖</p>
+            </div>
+            <div class="award-info">
+              <p><strong>团队名称：</strong>编程王者</p>
+              <p><strong>获奖日期：</strong>2023年9月10日</p>
+              <p><strong>排名：</strong>第一名</p>
+              <a href="#">查看详情</a>
+            </div>
+          </div>
+
+          <!-- 奖项卡片 2 -->
+          <div class="award-item">
+            <div class="award-image">
+              <img src="https://via.placeholder.com/200" alt="奖项图片">
+              <p>数学竞赛二等奖</p>
+            </div>
+            <div class="award-info">
+              <p><strong>团队名称：</strong>数学小天才</p>
+              <p><strong>获奖日期：</strong>2023年6月25日</p>
+              <p><strong>排名：</strong>第二名</p>
+              <a href="#">查看详情</a>
+            </div>
+          </div>
+
+          <!-- 奖项卡片 3 -->
+          <div class="award-item">
+            <div class="award-image">
+              <img src="https://via.placeholder.com/200" alt="奖项图片">
+              <p>创新设计大赛三等奖</p>
+            </div>
+            <div class="award-info">
+              <p><strong>团队名称：</strong>创意工坊</p>
+              <p><strong>获奖日期：</strong>2023年12月1日</p>
+              <p><strong>排名：</strong>第三名</p>
+              <a href="#">查看详情</a>
+            </div>
+          </div>
+
+          <!-- 更多奖项... -->
+        </div>
+      </div>
+
+      <!-- 主内容区 -->
+      <div class="main-content">
+        <!-- 资料浏览页面内容 -->
+        <div class="resources" id="resources">
+          <div class="resources-header">
+            <h4>资料浏览</h4>
+          </div>
+
+          <!-- 资料列表 -->
+          <div class="resources-list">
+            <!-- 资料卡片 1 -->
+            <div class="resource-item">
+              <div class="resource-info">
+                <h5>编程大赛规则.pdf</h5>
+                <p><strong>类型：</strong>PDF 文件</p>
+                <p><strong>上传日期：</strong>2023年8月1日</p>
+              </div>
+              <div class="resource-actions">
+                <a href="#" class="btn btn-primary">查看</a>
+                <a href="#" class="btn btn-secondary">下载</a>
+              </div>
+            </div>
+
+            <!-- 资料卡片 2 -->
+            <div class="resource-item">
+              <div class="resource-info">
+                <h5>数学竞赛说明.docx</h5>
+                <p><strong>类型：</strong>Word 文件</p>
+                <p><strong>上传日期：</strong>2023年7月15日</p>
+              </div>
+              <div class="resource-actions">
+                <a href="#" class="btn btn-primary">查看</a>
+                <a href="#" class="btn btn-secondary">下载</a>
+              </div>
+            </div>
+
+            <!-- 资料卡片 3 -->
+            <div class="resource-item">
+              <div class="resource-info">
+                <h5>科技创新挑战赛报名表.xlsx</h5>
+                <p><strong>类型：</strong>Excel 文件</p>
+                <p><strong>上传日期：</strong>2023年9月5日</p>
+              </div>
+              <div class="resource-actions">
+                <a href="#" class="btn btn-primary">查看</a>
+                <a href="#" class="btn btn-secondary">下载</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 系统设置页面内容 -->
+        <div class="settings" id="settings">
+          <div class="settings-header">
+            <h4>系统设置</h4>
+          </div>
+
+          <!-- 系统设置卡片 1：用户信息 -->
+          <div class="settings-card">
+            <h5>用户信息</h5>
+            <form>
+              <div class="mb-3">
+                <label for="username" class="form-label">用户名</label>
+                <input type="text" class="form-control" id="username" value="John Doe" disabled>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">邮箱地址</label>
+                <input type="email" class="form-control" id="email" value="john.doe@example.com" disabled>
+              </div>
+            </form>
+          </div>
+
+          <!-- 系统设置卡片 2：修改密码 -->
+          <div class="settings-card">
+            <h5>修改密码</h5>
+            <form>
+              <div class="mb-3">
+                <label for="current-password" class="form-label">当前密码</label>
+                <input type="password" class="form-control" id="current-password">
+              </div>
+              <div class="mb-3">
+                <label for="new-password" class="form-label">新密码</label>
+                <input type="password" class="form-control" id="new-password">
+              </div>
+              <div class="mb-3">
+                <label for="confirm-password" class="form-label">确认新密码</label>
+                <input type="password" class="form-control" id="confirm-password">
+              </div>
+              <button type="submit" class="btn btn-primary">提交</button>
+            </form>
+          </div>
+
+          <!-- 系统设置卡片 3：选择主题 -->
+          <div class="settings-card">
+            <h5>主题选择</h5>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="theme" id="light-theme" checked>
+              <label class="form-check-label" for="light-theme">
+                Light Theme
+              </label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="theme" id="dark-theme">
+              <label class="form-check-label" for="dark-theme">
+                Dark Theme
+              </label>
+            </div>
+            <button type="button" class="btn btn-secondary mt-3">保存设置</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+
+
 
 </body>
 
